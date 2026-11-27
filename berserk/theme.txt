@@ -3,14 +3,14 @@
 desktop-image: "berserk.png"
 title-text: ""
 terminal-font: "Hack Bold 18"
-terminal-left: "20%"
-terminal-top: "35%"
-terminal-width: "60%"
-terminal-height: "40%"
-terminal-box: "menu_bkg_*.png"
+terminal-left: "0"
+terminal-top: "0"
+terminal-width: "0"
+terminal-height: "0"
+#terminal-box: "menu_bkg_*.png"
 
 + boot_menu {
-    menu_pixmap_style = "boot_menu_*.png"
+    #menu_pixmap_style = "boot_menu_*.png"
     left = 20%
     width = 60%
     top = 30%
