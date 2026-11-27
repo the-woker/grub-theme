@@ -33,17 +33,3 @@ terminal-border: "0"
     scrollbar_width = 10
     scrollbar_thumb = "slider_*.png"
 }
-
-# Progress bar
-+ progress_bar {
-    id = "__timeout__"
-    left = 25%
-    width = 50%
-    top = 75%
-    height = 20
-    text = ""
-    text_color = "#ffffff"
-    font = "Norwester Regular 16"
-    bar_style = "progress_bar_*.png"
-    highlight_style = "progress_highlight_*.png"
-}
