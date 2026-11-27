@@ -22,6 +22,7 @@ desktop-color: "#808080"
     item_padding = 16
     item_spacing = 20
     selected_item_pixmap_style = "select_*.png"
+    menu_pixmap_style = "boot_menu_*.png"
     scrollbar = true
     scrollbar_width = 10
     scrollbar_thumb = "slider_*.png"
