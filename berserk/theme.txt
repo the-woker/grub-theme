@@ -3,11 +3,7 @@
 desktop-image: "berserk.png"
 title-text: ""
 terminal-font: "Hack Bold 18"
-terminal-left: "0"
-terminal-top: "0"
-terminal-width: "0"
-terminal-height: "0"
-#terminal-box: "menu_bkg_*.png"
+desktop-color: "#808080"
 
 + boot_menu {
     #menu_pixmap_style = "boot_menu_*.png"
