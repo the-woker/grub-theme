@@ -1,13 +1,11 @@
-# Anime GRUB Theme by xandemon
-
 desktop-image: "berserk.png"
 title-text: ""
 terminal-font: "Hack Bold 18"
 terminal-box: "terminal_*.png"
-terminal-left: "99%"
-terminal-top: "99%"
-terminal-width: "1%"
-terminal-height: "1%"
+terminal-left: "15%"
+terminal-top: "20%"
+terminal-width: "70%"
+terminal-height: "55%"
 desktop-color: "#808080"
 
 + boot_menu {
