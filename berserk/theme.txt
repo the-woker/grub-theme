@@ -3,6 +3,7 @@
 desktop-image: "berserk.png"
 title-text: ""
 terminal-font: "Hack Bold 18"
+terminal-box: "terminal_*.png"
 desktop-color: "#808080"
 
 + boot_menu {
